@@ -116,3 +116,51 @@ body {
   div.equal:active {
 	font-weight: bold;
   }
+
+
+  @media (max-width: 768px) {
+
+	body{
+		width: 100%;
+		.calculator{
+			.buttons{
+				.operators{
+					div{
+						width: 53px;
+						font-size: 21px;
+
+					}
+				}
+			}
+		}
+	}
+
+	.input{
+	
+	}
+	.operators{
+		div{
+			width: 56px;
+    		font-size: 21px;
+
+		}
+	}
+	.numbers{
+		.button{
+		 width: 53px;
+   		 font-size: 19px;
+		}
+		div{
+		 width: 53px;
+   		 font-size: 19px;
+		}
+		.clear{
+		 width: 53px;
+   		 font-size: 19px;
+		}
+	}
+	#result{
+			width: 14%;
+			padding: 99px 10px;
+		}
+  }
