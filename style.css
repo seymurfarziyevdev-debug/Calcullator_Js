@@ -126,7 +126,7 @@ body {
 			.buttons{
 				.operators{
 					div{
-						width: 53px;
+						width: 49px;
 						font-size: 21px;
 
 					}
@@ -147,15 +147,15 @@ body {
 	}
 	.numbers{
 		.button{
-		 width: 53px;
+		 width: 49px;
    		 font-size: 19px;
 		}
 		div{
-		 width: 53px;
+		 width: 49px;
    		 font-size: 19px;
 		}
 		.clear{
-		 width: 53px;
+		 width: 49px;
    		 font-size: 19px;
 		}
 	}
